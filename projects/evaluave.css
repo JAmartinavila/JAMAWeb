@@ -26,3 +26,26 @@
 .ev-story-img img { height:auto; object-fit:contain; transition:none; }
 .ev-story-img:hover img { transform:none; }
 .ev-method img, .ev-person img, .ev-video-poster img { height:auto; object-fit:contain; }
+.ev-hero {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.ev-hero-img {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.ev-hero-img img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
