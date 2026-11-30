@@ -1,0 +1,50 @@
+EVALUAVE — INSTRUCCIONES DE INSTALACIÓN
+==========================================
+
+1. Descomprime este ZIP.
+2. Copia la carpeta `projects` del ZIP DENTRO de la raíz de tu repositorio JAMAWeb, fusionándola con tu carpeta `projects` actual (NO borres los otros proyectos).
+3. Se reemplaza únicamente `projects/EVALUAVE.qmd`; se añaden `projects/evaluave.css` y `projects/evaluave-media/`.
+4. No necesitas modificar `Projects.qmd`: ya apunta a `projects/EVALUAVE.html`.
+5. Desde la raíz de JAMAWeb, ejecuta `quarto preview` o `quarto render projects/EVALUAVE.qmd` y comprueba la página.
+6. Guarda los cambios con GitHub Desktop, haz commit y push; comprueba el desplegado de GitHub Pages.
+
+VÍDEOS (DOS OPCIONES)
+====================
+
+A) RECOMENDADA, YouTube sin listado o Vimeo
+   Sube el vídeo a YouTube como «Oculto» y obtén su ID (ej.: https://youtu.be/ABC12345678).
+   Dentro de `projects/EVALUAVE.qmd` localiza cada bloque:
+   `<div class="ev-video-poster"> ... </div>`
+   Sustituye SOLO ese bloque por este iframe (cambiando VIDEO_ID):
+
+   <div class="ev-video-poster">
+     <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Honey buzzard field video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="width:100%;height:100%;border:0"></iframe>
+   </div>
+
+   Haz esto una vez por cada vídeo. Cambia también la línea VIDEO PLACEHOLDER · NOT YET PLAYABLE por `FIELD VIDEO`.
+
+B) MP4 PROPIO (recomendado solo si los archivos no son grandes)
+   Crea `projects/evaluave-media/videos/` y copia `hornet-attack.mp4` y `nest-life.mp4`.
+   Sustituye cada `.ev-video-poster` como sigue:
+
+   <div class="ev-video-poster">
+     <video controls preload="metadata" playsinline poster="evaluave-media/hornet-nest.jpg" style="width:100%;height:100%;object-fit:cover">
+       <source src="evaluave-media/videos/hornet-attack.mp4" type="video/mp4">
+       Tu navegador no permite reproducir este vídeo.
+     </video>
+   </div>
+
+   Para el segundo vídeo cambia el nombre del archivo y el poster a `camera-nest.png`.
+
+ATENCIÓN A LOS DERECHOS DE LAS FOTOGRAFÍAS
+========================================
+Se han mantenido los créditos a Luis Ogando y al centro de recuperación portugués y el logo UAH en fotos originales.
+Confirma el permiso para reproducir públicamente estas fotografías, sobre todo las cedidas por terceros.
+
+CRITERIOS EDITORIALES
+====================
+- Idioma inglés, coherente con la web personal.
+- Datos derivados del borrador de Quercus del 30/11/2026, que contiene cambios controlados; verificar cifras definitivas antes de publicar.
+- Son estimaciones, no ahorros públicos reales. No se afirma que la depredación erradique la avispa asiática.
+- Fotografías originales sin conversión, reducción ni recorte. CSS limita su ancho para encajar en la web. El paquete será más pesado y puede cargar más lentamente.
+- CSS encapsulado en `.ev-page` para no cambiar estilos de otras páginas.
