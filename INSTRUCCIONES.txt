@@ -1,15 +1,23 @@
-EVALUAVE — videos de YouTube incrustados (01/12/2026)
+JAMAWeb / QUEVADIS — instalación (01-12-2026)
 
-Se han incorporado dos reproductores adaptables a ordenador y móvil en la sección “Science in motion”:
-1. Abejero atacando un avispero de avispa asiática: https://youtu.be/0iGxbsAm5dk
-2. Pollito de abejero siendo alimentado: https://youtu.be/yGuHjNSv0Bw
+CAMBIOS:
+- Projects.qmd: solamente cambia la miniatura de QueVADIS de diagrama a fotografía de bellotas. Mantiene íntegro el diseño de las TRES tarjetas y los enlaces existentes.
+- projects/QUEVAIDS.qmd: nueva página en inglés con diseño editorial parecido a EVALUAVE, manteniendo el nombre original del archivo para conservar la URL existente.
+- projects/quevadis.css: estilos solo para esta página.
+- projects/QUEVADIS.jpg: diagrama original, colocado al inicio sin modificar.
+- projects/quevadis-media/: 14 fotos suministradas, copiadas sin editar ni recomprimir, con nombres legibles.
 
-INSTALACIÓN
-1. Descomprime este ZIP.
-2. Copia projects/EVALUAVE.qmd y projects/evaluave.css a la carpeta projects de tu repositorio JAMAWeb, reemplazando las versiones anteriores.
-3. NO modifiques la carpeta evaluave-media. Sus fotos originales se mantienen exactamente como estaban.
-4. Abre quarto preview si lo tienes y luego haz Commit + Push desde GitHub Desktop.
+INSTALAR:
+1. Copia Projects.qmd a la RAÍZ del repositorio JAMAWeb (sobrescribe el anterior).
+2. Copia todos los archivos de la carpeta projects/ del ZIP a JAMAWeb/projects/ (fusiona carpetas).
+3. NO copies nada a _site: Quarto lo genera.
+4. Ejecuta quarto preview para comprobar los cambios.
+5. En GitHub Desktop, haz Commit y Push origin.
 
-Los videos siguen alojados en YouTube en modo oculto. Cualquiera que visite la pagina puede reproducirlos sin que se hagan publicos en la busqueda de YouTube. Se usa youtube-nocookie.com para reducir cookies durante la insercion.
+IMPORTANTE: El archivo del proyecto existente se llama QUEVAIDS.qmd, no QUEVADIS.qmd. Se conserva el nombre para no romper el enlace actual projects/QUEVAIDS.html. Si decides renombrarlo después, habrá que actualizar también el enlace de Projects.qmd y cualquier referencia externa.
 
-Se conservan los anteriores cambios: sin titulo automatico visible, titular dorado uniforme y sin la barra de navegacion bajo la fotografia.
+SOBRE LOS CONTENIDOS:
+- Objetivos y métodos: memoria científica QueVADIS aportada.
+- Resultados concretos: Lorente-Casalini et al. (2026), Journal of Applied Ecology, DOI 10.1111/1365-2664.70539. Investigación apoyada por QueVADIS y EVALUAVE.
+- Fotografías: originales recibidas en ZIP. No se han alterado. La única adaptación tipo recorte es visual (object-fit:cover) en la miniatura de la tarjeta Research, sin tocar el archivo.
+
