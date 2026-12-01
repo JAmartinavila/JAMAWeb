@@ -1,16 +1,12 @@
-JAMAWeb — DOS CAMBIOS PUNTUALES (01/12/2026)
+ACTUALIZACION DEL EQUIPO FINAL DE EVALUAVE
 
-CAMBIOS:
-1) Projects.qmd: la tarjeta EVALUAVE en Research & Fieldwork muestra la misma foto original del abejero posado que ya aparece en la cabecera de EVALUAVE.
-2) projects/EVALUAVE.qmd: nueva sección sobre el ciclo anual justo después de la cabecera, con el gráfico EVALUAVE.jpg y tres párrafos breves en inglés.
-3) projects/evaluave.css: SOLO se han añadido las reglas de la sección del ciclo. No se han modificado los estilos anteriores.
+Este paquete solo cambia las fotografias del bloque final 'Research team'.
+No modifica ninguna otra seccion ni el CSS.
 
-INSTALACIÓN:
-- Copiar Projects.qmd a la raíz del repositorio JAMAWeb/ (sustituir el archivo anterior).
-- Copiar projects/EVALUAVE.qmd y projects/evaluave.css a JAMAWeb/projects/ (sustituir los anteriores).
-- Copiar projects/EVALUAVE.jpg a JAMAWeb/projects/ si no existe ya. Este es exactamente el archivo que has subido, sin cambios. No edites nada manualmente en _site/; Quarto genera esa carpeta.
-- Mantener la carpeta projects/evaluave-media/ tal como está, en particular hero-honey-buzzard.jpg.
-- Ejecutar quarto preview en la raíz y comprobar la página Research y EVALUAVE; luego Commit y Push origin en GitHub Desktop.
+Copiar en JAMAWeb:
+- projects/EVALUAVE.qmd
+- projects/evaluave-media/luisa-team.png
+- projects/evaluave-media/salvador-team.png
+- projects/evaluave-media/jose-team.png
 
-NOTA:
-La miniatura de Research utiliza object-fit:cover porque la tarjeta es horizontal y la foto original es vertical. Solo recorta el área visible en pantalla; NO modifica el archivo fotográfico. La imagen del ciclo sí aparece ENTERA, sin recortes.
+Luego hacer Commit y Push.
