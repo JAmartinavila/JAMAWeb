@@ -88,12 +88,13 @@ body:has(.qv-page) .quarto-title-block { display:none !important; }
 .qv-finding-note {font-size:.78rem;color:#c9dccf;line-height:1.7;margin:17px 0 0;}
 .qv-methods {padding:82px 0;}
 .qv-method-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
-.qv-method {background:#fff;border:1px solid #dce5d9;border-radius:13px;overflow:hidden;}
-.qv-method-photo {height:210px;display:grid;place-items:center;background:#f0f4ee;padding:10px;}
-.qv-page .qv-method-photo img {width:100%;height:100%;object-fit:contain;border-radius:6px;}
-.qv-method>div:last-child {padding:18px 21px 24px;}
+/* Fieldwork cards: photos in a separate image tray, with captions underneath. */
+.qv-page .qv-method {display:flex;flex-direction:column;min-width:0;margin:0;background:#fff;border:1px solid #dce5d9;border-radius:13px;overflow:hidden;}
+.qv-page .qv-method-photo {display:flex;align-items:center;justify-content:center;flex:0 0 220px;height:220px;min-height:0;min-width:0;background:#f0f4ee;padding:12px;overflow:hidden;}
+.qv-page .qv-method-photo img {display:block;width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain;margin:0 auto;border-radius:6px;}
+.qv-page .qv-method figcaption.qv-method-caption {position:static!important;display:block;flex:1 0 auto;min-width:0;margin:0;padding:19px 21px 24px;background:#fff;color:#556e5b;text-align:left;}
 .qv-page .qv-method h3 {font:normal 1.34rem/1.28 Georgia,serif;color:#224734;margin:0 0 10px;}
-.qv-method p {font-size:.9rem;line-height:1.75;color:#556e5b;margin:0;}
+.qv-page .qv-method p {font-size:.9rem;line-height:1.75;color:#556e5b;margin:0;}
 .qv-method-foot {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:28px;margin-top:20px;padding:16px;border:1px solid #dce5d9;background:#f8faf6;border-radius:13px;}
 .qv-page .qv-method-foot img {width:100%;height:auto;max-height:220px;object-fit:contain;border-radius:7px;}
 .qv-method-foot p {margin:0;padding:14px;}
