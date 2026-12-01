@@ -1,25 +1,3 @@
-JAMAWeb · RESEARCH & FIELDWORK · CORRECCIÓN CSS (25/11/2026)
+EVALUAVE: actualizacion de diseño y navegación.
 
-QUÉ PASABA
-La página Projects.qmd se había actualizado en GitHub, pero las clases rf-* NO estaban
-incluidas en el styles.css publicado; por tanto, el HTML se veía sin la maquetación del preview.
-
-ARREGLO A PRUEBA DE OLVIDOS
-El nuevo Projects.qmd contiene sus propias reglas CSS dentro de un bloque HTML válido de
-Quarto. Ya NO hace falta pegar CSS en styles.css ni modificar _quarto.yml.
-
-INSTALACIÓN
-1. Sustituir el Projects.qmd de la RAÍZ de JAMAWeb por este.
-2. Copiar las tres imágenes incluidas a JAMAWeb/projects/ (permitir sobrescritura).
-3. No sustituir styles.css, _quarto.yml ni las páginas individuales de los proyectos.
-4. Guardar, commit y push en GitHub Desktop. GitHub Actions publicará la nueva versión.
-5. Si sigue apareciendo la versión anterior, recargar la página con Ctrl+F5.
-
-NOTA
-research-index-v3.css se incluye como referencia editable; NO hace falta instalarlo.
-No pegarlo también en styles.css para evitar duplicar las reglas.
-
-LINKS DE LOS TRES PROYECTOS
-projects/EVALUAVE.html
-projects/QUEVAIDS.html (nombre heredado del archivo existente)
-projects/BiosCV.html
+Copia estos dos archivos en la carpeta projects/ de JAMAWeb. Conserva intacta tu carpeta projects/evaluave-media con las fotografías originales. Si aún no tienes las imágenes, utiliza el ZIP completo.
