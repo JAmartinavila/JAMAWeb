@@ -1,12 +1,11 @@
-ACTUALIZACION DEL EQUIPO FINAL DE EVALUAVE
+RESTAURACIÓN DE RESEARCH & FIELDWORK
 
-Este paquete solo cambia las fotografias del bloque final 'Research team'.
-No modifica ninguna otra seccion ni el CSS.
+Se ha restaurado el diseño original de tres tarjetas en columnas, con miniaturas del mismo tamaño.
+El archivo anterior había perdido el bloque de CSS que daba formato a las tarjetas.
+La tarjeta EVALUAVE mantiene la fotografía original del abejero posado: projects/evaluave-media/hero-honey-buzzard.jpg.
+La foto se recorta únicamente al visualizarse, mediante object-fit: cover y object-position: 64% 24%; el archivo de imagen NO se modifica.
 
-Copiar en JAMAWeb:
-- projects/EVALUAVE.qmd
-- projects/evaluave-media/luisa-team.png
-- projects/evaluave-media/salvador-team.png
-- projects/evaluave-media/jose-team.png
-
-Luego hacer Commit y Push.
+INSTALACIÓN:
+Copia Projects.qmd a la raíz del repositorio JAMAWeb, sustituyendo el anterior.
+No sustituyas NINGÚN archivo de projects/, ni imágenes, ni CSS.
+Después: commit y push desde GitHub Desktop.
