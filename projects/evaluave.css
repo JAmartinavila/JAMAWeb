@@ -307,3 +307,42 @@ body:has(.ev-page) .quarto-title-block { display:none !important; }
 @media(prefers-reduced-motion:reduce) {
   .ev-page * { scroll-behavior:auto !important; transition:none !important; }
 }
+
+
+/* EVALUAVE · annual-cycle illustration, added directly below the hero.
+   The uploaded figure is never cropped, recompressed or altered. */
+.ev-cycle {
+  background:#ffffff;
+  border-bottom:1px solid #dce5d9;
+  padding:clamp(44px,5.6vw,76px) 0;
+}
+.ev-cycle-grid {
+  display:grid;
+  grid-template-columns:minmax(0,1.45fr) minmax(260px,.75fr);
+  gap:clamp(26px,4vw,52px);
+  align-items:center;
+}
+.ev-cycle-figure { min-width:0; margin:0; }
+.ev-cycle-figure a { display:block; border:1px solid #dce5d9; border-radius:12px; padding:11px; background:#fff; }
+.ev-cycle-figure a:focus-visible { outline:3px solid #28664d; outline-offset:3px; }
+.ev-page .ev-cycle-figure img {
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto;
+  object-fit:contain;
+}
+.ev-cycle-figure figcaption { margin-top:10px; font-size:.75rem; line-height:1.55; color:#58705f; }
+.ev-page .ev-cycle-copy h2 {
+  color:#1e402f;
+  font:normal clamp(1.8rem,2.7vw,2.55rem)/1.16 Georgia,serif;
+  letter-spacing:-.025em;
+  margin:12px 0 18px;
+}
+.ev-cycle-copy p { margin:0 0 14px; color:#4b6254; line-height:1.82; }
+@media (max-width:850px) {
+  .ev-cycle-grid { grid-template-columns:1fr; gap:24px; }
+}
+@media (max-width:650px) {
+  .ev-cycle { padding:46px 0; }
+}
