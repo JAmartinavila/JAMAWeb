@@ -85,7 +85,11 @@ format:
     <div class="ev-videos">
       <div class="ev-video-card">
         <div class="ev-video-frame">
-          <iframe src="https://www.youtube-nocookie.com/embed/0iGxbsAm5dk" title="Honey buzzard attacking a yellow-legged hornet nest" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <button class="ev-video-launch" type="button" data-youtube-id="0iGxbsAm5dk" data-video-title="Honey buzzard attacking a yellow-legged hornet nest">
+            <img class="ev-video-thumb" src="evaluave-media/hornet-nest.jpg" alt="Preview image for the video of a honey buzzard attacking a yellow-legged hornet nest" loading="lazy">
+            <span class="ev-video-overlay"></span>
+            <span class="ev-video-play" aria-hidden="true">▶</span>
+          </button>
         </div>
         <div class="ev-video-body">
           <h3>01 · A honey buzzard attacks a yellow-legged hornet nest</h3>
@@ -95,7 +99,11 @@ format:
       </div>
       <div class="ev-video-card">
         <div class="ev-video-frame">
-          <iframe src="https://www.youtube-nocookie.com/embed/yGuHjNSv0Bw" title="Honey buzzard chick being fed at the nest" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <button class="ev-video-launch" type="button" data-youtube-id="yGuHjNSv0Bw" data-video-title="Honey buzzard chick being fed at the nest">
+            <img class="ev-video-thumb" src="evaluave-media/camera-nest.png" alt="Preview image for the video of a honey buzzard chick being fed at the nest" loading="lazy">
+            <span class="ev-video-overlay"></span>
+            <span class="ev-video-play" aria-hidden="true">▶</span>
+          </button>
         </div>
         <div class="ev-video-body">
           <h3>02 · Feeding a honey buzzard chick</h3>
@@ -106,6 +114,25 @@ format:
     </div>
   </div>
 </section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.ev-video-launch').forEach(function (button) {
+      button.addEventListener('click', function () {
+        var videoId = button.getAttribute('data-youtube-id');
+        var title = button.getAttribute('data-video-title') || 'YouTube video';
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + videoId + '?autoplay=1&rel=0';
+        iframe.title = title;
+        iframe.loading = 'lazy';
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        button.replaceWith(iframe);
+      });
+    });
+  });
+</script>
 
   <section class="ev-wrap ev-team"><div class="ev-heading"><span class="ev-eyebrow">The people behind the research</span><h2 class="ev-section-title">A collective field effort.</h2><p>Research combining ecology, ornithology, field techniques, laboratory analysis and ecosystem-service valuation.</p></div><div class="ev-team-grid">
     <div class="ev-person"><img src="evaluave-media/jorge-field.jpeg" alt="Jorge Ángel Martín-Ávila in the field" loading="lazy"><strong>Jorge A. Martín-Ávila</strong><span>Ecology · fieldwork · data analysis</span></div>
