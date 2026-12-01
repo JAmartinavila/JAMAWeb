@@ -119,7 +119,7 @@ body:has(.rf-index) #quarto-content.page-layout-full .quarto-title { display:non
       </a>
       <a class="rf-card rf-card-quevadis" href="projects/QUEVAIDS.html" aria-label="Explore QueVADIS project">
         <div class="rf-card-media rf-card-media-photo">
-          <img src="projects/quevadis-media/acorns-closeup.jpeg" alt="Close-up of acorns, illustrating seed diversity and the start of oak regeneration" loading="lazy">
+          <img src="projects/quevadis-media/acorns-closeup.jpeg" alt="Close-up of acorns, illustrating seed diversity and the start of oak regeneration" style="object-position:50% 50%;" loading="lazy">
           <span class="rf-card-number">02</span>
         </div>
         <div class="rf-card-content">
