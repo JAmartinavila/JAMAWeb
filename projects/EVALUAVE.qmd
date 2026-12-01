@@ -1,11 +1,12 @@
 ---
-title: false
+title: "EVALUAVE | Honey buzzards and invasive hornets"
 pagetitle: "EVALUAVE | Honey buzzards and invasive hornets"
 description: "How European honey buzzards help regulate invasive yellow-legged hornets: field research, GPS tracking, nest cameras and ecosystem services."
 page-layout: full
 toc: false
 format:
   html:
+    title-block-style: none
     css: evaluave.css
 ---
 

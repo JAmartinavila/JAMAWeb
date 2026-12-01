@@ -1,0 +1,6 @@
+1. Sustituye JAMAWeb/projects/EVALUAVE.qmd por el archivo incluido.
+2. Si ya tenías el nuevo CSS, no es necesario reemplazarlo.
+3. No cambies las fotos: projects/evaluave-media queda intacto.
+4. Commit y push en GitHub Desktop.
+
+Correccion: title YAML es una cadena, y la cabecera automática se oculta con format.html.title-block-style: none.
