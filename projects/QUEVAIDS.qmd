@@ -137,9 +137,18 @@ format:
   <section class="qv-wrap qv-methods" id="qv-fieldwork" aria-labelledby="qv-methods-heading">
     <div class="qv-section-intro"><span class="qv-eyebrow">How the research is carried out</span><h2 id="qv-methods-heading">From landscapes to seedlings.</h2><p>QueVADIS connects large-scale data with observation and experiments in the field and laboratory. The photographs below were provided by the project collaborators.</p></div>
     <div class="qv-method-grid">
-      <div class="qv-method"><div class="qv-method-photo"><img src="quevadis-media/field-team.jpeg" alt="Field researchers examining vegetation in an open oak landscape" loading="lazy"></div><div><h3>Surveying diverse landscapes</h3><p>Comparing forest, agricultural and shrubland settings along climatic and ecological gradients.</p></div></div>
-      <div class="qv-method"><div class="qv-method-photo"><img src="quevadis-media/experimental-cage.jpeg" data-fallback="quevadis-media/experimental-cage.jpeg" alt="Protective experimental mesh around a planted seedling" loading="lazy"></div><div><h3>Following seeds and seedlings</h3><p>Monitoring experimental acorns and young oaks as they germinate, emerge and survive.</p></div></div>
-      <div class="qv-method"><div class="qv-method-photo"><img src="quevadis-media/monitoring-plants.jpeg" alt="Researchers monitoring vegetation in a sunlit woodland" loading="lazy"></div><div><h3>Testing plant interactions</h3><p>Observing how shrubs, soils, microclimate and herbivory influence the earliest stages of oak establishment.</p></div></div>
+      <figure class="qv-method">
+        <div class="qv-method-photo"><img src="quevadis-media/field-team.jpeg" alt="Field researchers examining vegetation in an open oak landscape" loading="lazy"></div>
+        <figcaption class="qv-method-caption"><h3>Surveying diverse landscapes</h3><p>Comparing forest, agricultural and shrubland settings along climatic and ecological gradients.</p></figcaption>
+      </figure>
+      <figure class="qv-method">
+        <div class="qv-method-photo"><img src="quevadis-media/experimental-cage.jpeg" alt="Protective experimental mesh around a planted seedling" loading="lazy"></div>
+        <figcaption class="qv-method-caption"><h3>Following seeds and seedlings</h3><p>Monitoring experimental acorns and young oaks as they germinate, emerge and survive.</p></figcaption>
+      </figure>
+      <figure class="qv-method">
+        <div class="qv-method-photo"><img src="quevadis-media/monitoring-plants.jpeg" alt="Researchers monitoring vegetation in a sunlit woodland" loading="lazy"></div>
+        <figcaption class="qv-method-caption"><h3>Testing plant interactions</h3><p>Observing how shrubs, soils, microclimate and herbivory influence the earliest stages of oak establishment.</p></figcaption>
+      </figure>
     </div>
     <div class="qv-method-foot"><img src="quevadis-media/field-experiment.jpeg" alt="Study plot in grassland and shrub habitat" loading="lazy"><p><strong>Where the work happens</strong><span>Field sites span Atlantic Galicia and Mediterranean environments in Madrid, Guadalajara and Ciudad Real. Together they capture differences in rainfall, vegetation and landscape configuration.</span></p></div>
   </section>

@@ -1,11 +1,13 @@
-RESTAURACIÓN DE RESEARCH & FIELDWORK
+QUEVADIS · Correccion pies de foto "From landscapes to seedlings"
 
-Se ha restaurado el diseño original de tres tarjetas en columnas, con miniaturas del mismo tamaño.
-El archivo anterior había perdido el bloque de CSS que daba formato a las tarjetas.
-La tarjeta EVALUAVE mantiene la fotografía original del abejero posado: projects/evaluave-media/hero-honey-buzzard.jpg.
-La foto se recorta únicamente al visualizarse, mediante object-fit: cover y object-position: 64% 24%; el archivo de imagen NO se modifica.
+Sustituye solamente estos dos archivos en JAMAWeb/projects/:
+- QUEVAIDS.qmd (nombre existente, conservado para mantener el enlace)
+- quevadis.css
 
-INSTALACIÓN:
-Copia Projects.qmd a la raíz del repositorio JAMAWeb, sustituyendo el anterior.
-No sustituyas NINGÚN archivo de projects/, ni imágenes, ni CSS.
-Después: commit y push desde GitHub Desktop.
+No modifiques la carpeta quevadis-media ni Projects.qmd.
+
+CAMBIO: las tres tarjetas de fotografia de campo ahora utilizan un figcaption debajo de la imagen, con fondo blanco, sin superposicion y con distribucion adaptativa para movil.
+
+No cambia ninguna otra seccion del proyecto ni ninguna fotografia.
+
+Haz commit y push desde GitHub Desktop.
