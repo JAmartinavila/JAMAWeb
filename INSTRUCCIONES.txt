@@ -1,6 +1,12 @@
-1. Sustituye JAMAWeb/projects/EVALUAVE.qmd por el archivo incluido.
-2. Si ya tenías el nuevo CSS, no es necesario reemplazarlo.
-3. No cambies las fotos: projects/evaluave-media queda intacto.
-4. Commit y push en GitHub Desktop.
+EVALUAVE — tres ajustes visuales (01/12/2026)
 
-Correccion: title YAML es una cadena, y la cabecera automática se oculta con format.html.title-block-style: none.
+1) Ya no aparece el encabezado Quarto «EVALUAVE | Honey buzzards and invasive hornets» sobre la página.
+   Se ha eliminado únicamente la clave «title»; «pagetitle» se conserva para el título de la pestaña del navegador.
+2) Todo el titular «A natural ally against an invader.» utiliza un único tono dorado legible (#8b621c). «invader.» sigue en cursiva.
+3) Se ha eliminado la barra de navegación que aparecía bajo la foto principal («Explore | The project | Discoveries | ...»).
+
+Instalación: Sustituye projects/EVALUAVE.qmd y projects/evaluave.css en JAMAWeb.
+Conserva la carpeta evaluave-media como está: ninguna fotografía ni referencia a ella ha cambiado.
+Publica mediante commit y push desde GitHub Desktop.
+
+Nota: No se ha ejecutado Quarto en este entorno.

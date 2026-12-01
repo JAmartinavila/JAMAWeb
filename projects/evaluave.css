@@ -59,14 +59,14 @@ body:has(.ev-page) .quarto-title-block { display:none !important; }
 .ev-page .ev-hero h1 {
   max-width:660px;
   font-family:Georgia,serif;
-  color:#153729 !important;
+  color:#8b621c !important; /* single readable gold for the entire title */
   font-weight:500;
   line-height:1.04;
   letter-spacing:-.05em;
   font-size:clamp(2.9rem,5.4vw,5.1rem);
   margin:22px 0 24px;
 }
-.ev-page .ev-hero h1 em { font-style:italic; color:#2b654a !important; }
+.ev-page .ev-hero h1 em { font-style:italic; color:inherit !important; }
 .ev-hero p {
   max-width:540px;
   margin:0;
@@ -112,13 +112,6 @@ body:has(.ev-page) .quarto-title-block { display:none !important; }
   object-fit:contain;
 }
 .ev-hero-visual figcaption { margin-top:11px; font-size:.76rem; line-height:1.5; color:#50685b; }
-
-/* Human-readable section navigation, horizontally scrollable on phones. */
-.ev-jump { background:#fff; border-bottom:1px solid var(--ev-line); }
-.ev-jump-items { display:flex; align-items:center; gap:5px; overflow-x:auto; padding:13px 0; scrollbar-width:thin; }
-.ev-jump-label { white-space:nowrap; padding-right:14px; margin-right:9px; border-right:1px solid var(--ev-line); text-transform:uppercase; font-weight:800; letter-spacing:.12em; font-size:.68rem; color:#7a684c; }
-.ev-page .ev-jump a { white-space:nowrap; text-decoration:none; padding:9px 13px; border-radius:8px; font-size:.84rem; font-weight:700; color:#335744; }
-.ev-page .ev-jump a:hover,.ev-page .ev-jump a:focus-visible { background:#eef4eb; color:#153729; }
 
 /* Introduction and accessible data blocks */
 .ev-intro { display:grid; grid-template-columns:1.15fr .85fr; gap:clamp(30px,5vw,75px); padding-top:75px; padding-bottom:70px; align-items:start; }
@@ -247,7 +240,6 @@ body:has(.ev-page) .quarto-title-block { display:none !important; }
   .ev-page .ev-hero h1 { font-size:clamp(2.8rem,10vw,4rem); margin:17px 0 19px; }
   .ev-page .ev-hero-photo img { max-height:330px; }
   .ev-hero-photo { padding:11px; }
-  .ev-jump-items { padding:8px 0; }
   .ev-intro,.ev-discoveries,.ev-methods,.ev-video-section,.ev-team { padding-top:58px; padding-bottom:58px; }
   .ev-discovery-guide { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-bottom:47px; }
   .ev-page a.ev-discovery-link { min-height:184px; }

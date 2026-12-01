@@ -1,5 +1,4 @@
 ---
-title: "EVALUAVE | Honey buzzards and invasive hornets"
 pagetitle: "EVALUAVE | Honey buzzards and invasive hornets"
 description: "How European honey buzzards help regulate invasive yellow-legged hornets: field research, GPS tracking, nest cameras and ecosystem services."
 page-layout: full
@@ -30,17 +29,6 @@ format:
     </div>
   </header>
 
-  <nav class="ev-jump" aria-label="Navigate the EVALUAVE story">
-    <div class="ev-wrap ev-jump-items">
-      <span class="ev-jump-label">Explore</span>
-      <a href="#ev-overview">The project</a>
-      <a href="#ev-discoveries">Discoveries</a>
-      <a href="#ev-methods">Fieldwork</a>
-      <a href="#ev-value">Why it matters</a>
-      <a href="#ev-videos">Videos</a>
-      <a href="#ev-pubs">Publications</a>
-    </div>
-  </nav>
 
   <section id="ev-overview" class="ev-wrap ev-intro" aria-label="Introduction">
     <div><span class="ev-eyebrow">The question behind the project</span><h2>Could biodiversity help us control an invasive species?</h2><div class="ev-prose"><p>The yellow-legged hornet (<i>Vespa velutina</i>) arrived in Europe in 2004 and reached the Iberian Peninsula in 2010. Its spread has affected pollinators, beekeeping and other human activities. Conventional control methods can struggle to reach colonies hidden deep in forests.</p><p>In the EVALUAVE research project, we investigated whether the European honey buzzard (<i>Pernis apivorus</i>) — a migratory raptor specialised in feeding on social wasps — could play a meaningful role in regulating this invader.</p></div></div>
