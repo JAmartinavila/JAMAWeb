@@ -74,10 +74,38 @@ format:
 
   <section id="ev-value" class="ev-value"><div class="ev-wrap ev-value-inner"><div><span class="ev-eyebrow">Why it matters</span><h2>The hidden economic value of a wild bird.</h2><p>By estimating what it would cost to remove the same number of hornet colonies manually, we valued the honey buzzard's pest-regulation activity across Galicia. A separate survey in Pontevedra measured the value that residents attach to conserving this service.</p><p class="ev-small">These are two different valuation methods. They cannot be added together and should not be confused with real budgetary savings or actual payments.</p></div><div class="ev-value-metrics"><div class="ev-value-metric"><strong>€2.6–6.4 million</strong><span>Estimated annual replacement-cost value of honey buzzard predation in Galicia</span></div><div class="ev-value-metric"><strong>€33.7 million</strong><span>Estimated social valuation based on 203 surveys in Pontevedra province</span></div></div></div></section>
 
-  <section class="ev-video-section" id="ev-videos"><div class="ev-wrap"><div class="ev-heading"><span class="ev-eyebrow">Watch the research</span><h2 class="ev-section-title">Science in motion.</h2><p>Two spaces are reserved for your original field videos. Replace these previews with playable embeds when you have their files or links.</p></div><div class="ev-videos">
-    <div class="ev-video-card"><div class="ev-video-poster"><img src="evaluave-media/hornet-nest.jpg" alt="Destroyed hornet nest, preview for a video of the honey buzzard's attack" loading="lazy"><span class="ev-video-badge">VIDEO PREVIEW</span></div><div class="ev-video-body"><h3>01 · A honey buzzard attacks a hornet nest</h3><p>See how this specialist predator reaches a colony hidden in the forest floor.</p><span class="ev-video-soon">VIDEO TO BE ADDED</span></div></div>
-    <div class="ev-video-card"><div class="ev-video-poster"><img src="evaluave-media/camera-nest.png" alt="Honey buzzard feeding its chick, preview for a nest-camera video" loading="lazy"><span class="ev-video-badge">VIDEO PREVIEW</span></div><div class="ev-video-body"><h3>02 · Life inside a honey buzzard nest</h3><p>Camera-trap footage revealing prey deliveries and parental care.</p><span class="ev-video-soon">VIDEO TO BE ADDED</span></div></div>
-  </div></div></section>
+
+<section class="ev-video-section" id="ev-videos">
+  <div class="ev-wrap">
+    <div class="ev-heading">
+      <span class="ev-eyebrow">Watch the research</span>
+      <h2 class="ev-section-title">Science in motion.</h2>
+      <p>Watch original field footage of a honey buzzard attacking a yellow-legged hornet nest and a chick being fed at its nest.</p>
+    </div>
+    <div class="ev-videos">
+      <div class="ev-video-card">
+        <div class="ev-video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/0iGxbsAm5dk" title="Honey buzzard attacking a yellow-legged hornet nest" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="ev-video-body">
+          <h3>01 · A honey buzzard attacks a yellow-legged hornet nest</h3>
+          <p>See how this specialist predator reaches a colony of the invasive <i>Vespa velutina</i>.</p>
+          <a class="ev-video-external" href="https://youtu.be/0iGxbsAm5dk" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+        </div>
+      </div>
+      <div class="ev-video-card">
+        <div class="ev-video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/yGuHjNSv0Bw" title="Honey buzzard chick being fed at the nest" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="ev-video-body">
+          <h3>02 · Feeding a honey buzzard chick</h3>
+          <p>Nest-camera footage showing a young honey buzzard being fed by an adult.</p>
+          <a class="ev-video-external" href="https://youtu.be/yGuHjNSv0Bw" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
   <section class="ev-wrap ev-team"><div class="ev-heading"><span class="ev-eyebrow">The people behind the research</span><h2 class="ev-section-title">A collective field effort.</h2><p>Research combining ecology, ornithology, field techniques, laboratory analysis and ecosystem-service valuation.</p></div><div class="ev-team-grid">
     <div class="ev-person"><img src="evaluave-media/jorge-field.jpeg" alt="Jorge Ángel Martín-Ávila in the field" loading="lazy"><strong>Jorge A. Martín-Ávila</strong><span>Ecology · fieldwork · data analysis</span></div>

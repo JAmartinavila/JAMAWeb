@@ -1,12 +1,15 @@
-EVALUAVE — tres ajustes visuales (01/12/2026)
+EVALUAVE — videos de YouTube incrustados (01/12/2026)
 
-1) Ya no aparece el encabezado Quarto «EVALUAVE | Honey buzzards and invasive hornets» sobre la página.
-   Se ha eliminado únicamente la clave «title»; «pagetitle» se conserva para el título de la pestaña del navegador.
-2) Todo el titular «A natural ally against an invader.» utiliza un único tono dorado legible (#8b621c). «invader.» sigue en cursiva.
-3) Se ha eliminado la barra de navegación que aparecía bajo la foto principal («Explore | The project | Discoveries | ...»).
+Se han incorporado dos reproductores adaptables a ordenador y móvil en la sección “Science in motion”:
+1. Abejero atacando un avispero de avispa asiática: https://youtu.be/0iGxbsAm5dk
+2. Pollito de abejero siendo alimentado: https://youtu.be/yGuHjNSv0Bw
 
-Instalación: Sustituye projects/EVALUAVE.qmd y projects/evaluave.css en JAMAWeb.
-Conserva la carpeta evaluave-media como está: ninguna fotografía ni referencia a ella ha cambiado.
-Publica mediante commit y push desde GitHub Desktop.
+INSTALACIÓN
+1. Descomprime este ZIP.
+2. Copia projects/EVALUAVE.qmd y projects/evaluave.css a la carpeta projects de tu repositorio JAMAWeb, reemplazando las versiones anteriores.
+3. NO modifiques la carpeta evaluave-media. Sus fotos originales se mantienen exactamente como estaban.
+4. Abre quarto preview si lo tienes y luego haz Commit + Push desde GitHub Desktop.
 
-Nota: No se ha ejecutado Quarto en este entorno.
+Los videos siguen alojados en YouTube en modo oculto. Cualquiera que visite la pagina puede reproducirlos sin que se hagan publicos en la busqueda de YouTube. Se usa youtube-nocookie.com para reducir cookies durante la insercion.
+
+Se conservan los anteriores cambios: sin titulo automatico visible, titular dorado uniforme y sin la barra de navegacion bajo la fotografia.
