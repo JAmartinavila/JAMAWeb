@@ -1,51 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/Blog.html</loc>
-    <lastmod>2026-12-05T16:33:09.381Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/projects/QUEVAIDS.html</loc>
-    <lastmod>2026-12-05T16:33:09.422Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/projects/BiosCV.html</loc>
-    <lastmod>2026-12-05T16:33:09.419Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/index.html</loc>
-    <lastmod>2026-12-05T16:33:09.385Z</lastmod>
+    <loc>https://jamartinavila.github.io/JAMAWeb/Projects.html</loc>
+    <lastmod>2026-12-05T16:47:01.486Z</lastmod>
   </url>
   <url>
     <loc>https://jamartinavila.github.io/JAMAWeb/Supervision.html</loc>
-    <lastmod>2026-12-05T16:33:09.384Z</lastmod>
+    <lastmod>2026-12-05T16:47:01.487Z</lastmod>
   </url>
   <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/Projects.html</loc>
-    <lastmod>2026-12-05T16:33:09.383Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/Conference_Contributions_JAMAWeb.html</loc>
-    <lastmod>2026-12-05T16:33:09.381Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/posts/Carabo.html</loc>
-    <lastmod>2026-12-05T16:33:09.387Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/About.html</loc>
-    <lastmod>2026-12-05T16:33:09.342Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamartinavila.github.io/JAMAWeb/Outreach.html</loc>
-    <lastmod>2026-12-05T16:33:09.383Z</lastmod>
+    <loc>https://jamartinavila.github.io/JAMAWeb/projects/QUEVAIDS.html</loc>
+    <lastmod>2026-12-05T16:47:01.533Z</lastmod>
   </url>
   <url>
     <loc>https://jamartinavila.github.io/JAMAWeb/projects/EVALUAVE.html</loc>
-    <lastmod>2026-12-05T16:33:09.421Z</lastmod>
+    <lastmod>2026-12-05T16:47:01.533Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamartinavila.github.io/JAMAWeb/About.html</loc>
+    <lastmod>2026-12-05T16:47:01.484Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamartinavila.github.io/JAMAWeb/Blog.html</loc>
+    <lastmod>2026-12-05T16:47:01.484Z</lastmod>
   </url>
   <url>
     <loc>https://jamartinavila.github.io/JAMAWeb/Publications.html</loc>
-    <lastmod>2026-12-05T16:33:09.383Z</lastmod>
+    <lastmod>2026-12-05T16:47:01.486Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamartinavila.github.io/JAMAWeb/index.html</loc>
+    <lastmod>2026-12-05T16:47:01.488Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamartinavila.github.io/JAMAWeb/projects/BiosCV.html</loc>
+    <lastmod>2026-12-05T16:47:01.531Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamartinavila.github.io/JAMAWeb/posts/Carabo.html</loc>
+    <lastmod>2026-12-05T16:47:01.488Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamartinavila.github.io/JAMAWeb/Outreach.html</loc>
+    <lastmod>2026-12-05T16:47:01.486Z</lastmod>
   </url>
 </urlset>
