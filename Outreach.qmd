@@ -1,6 +1,5 @@
 ---
 title: "Communication"
-description: "Science communication, wildlife stories, podcasts, media, FameLab and public engagement activities by Jorge A. Martín-Ávila."
 page-layout: full
 ---
 
